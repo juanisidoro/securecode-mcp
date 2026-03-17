@@ -2,6 +2,8 @@
 
 MCP Server for [SecureCodeHQ](https://securecodehq.com). Lets Claude Code access your secrets securely without ever seeing them.
 
+[![SecureCode MCP server](https://glama.ai/mcp/servers/juanisidoro/securecode-mcp/badges/card.svg)](https://glama.ai/mcp/servers/juanisidoro/securecode-mcp)
+
 ## Quick Start
 
 ```bash
